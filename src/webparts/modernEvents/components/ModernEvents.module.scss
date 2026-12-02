@@ -1,0 +1,276 @@
+.customEvents3MGoModern {
+  background: #ffffff;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  overflow: hidden;
+  padding: 24px;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+}
+
+.eventsListContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+}
+
+.eventCard {
+  align-items: center;
+  background: #FFFFFF;
+  border: 1px solid #E6E6E6;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  display: flex;
+  gap: 28px;
+  min-height: 112px;
+  padding: 16px 24px;
+  text-decoration: none;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  }
+}
+
+.eventDateContainer {
+  align-items: center;
+  border: 1px solid #E5E7EF;
+  border-radius: 8px;
+  display: flex;
+  flex: 0 0 86px;
+  flex-direction: column;
+  gap: 3px;
+  height: 80px;
+  justify-content: center;
+  width: 86px;
+}
+
+.eventMonth {
+  color: #D10411;
+  font-family: "3M Circular TT", Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  line-height: 100%;
+  text-align: center;
+}
+
+.eventDay {
+  color: #000000;
+  font-family: "3M Circular TT", Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 100%;
+  text-align: center;
+}
+
+.eventDetails {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.eventTitle {
+  color: #000000;
+  font-family: "3M Circular TT", Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.15;
+}
+
+.eventTime {
+  color: #767676;
+  font-family: "3M Circular TT", Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+
+.tileBar {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  padding: 0 0 6px;
+}
+
+.titleGroup {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  gap: 14px;
+  min-width: 0;
+}
+
+.titleLine {
+  background: #D10411;
+  border-radius: 2px;
+  display: inline-block;
+  flex: 0 0 84px;
+  height: 4px;
+  width: 84px;
+}
+
+.tileTitle {
+  color: #000000;
+  font-family: "3M Circular TT", Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 100%;
+  margin: 0;
+}
+
+.seeAll {
+  align-items: center;
+  background: #FFFFFF;
+  border: 1px solid #777777;
+  border-radius: 9999px;
+  color: #000000 !important;
+  cursor: pointer;
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-family: "3M Circular TT", Segoe UI, Tahoma, Geneva, Verdana, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.6px !important;
+  line-height: 100% !important;
+  padding: 8px 24px;
+  text-decoration: none !important;
+
+  &:hover,
+  &:focus {
+    background: #F2F2F2;
+    color: #000000;
+    text-decoration: underline !important;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+    text-underline-offset: 2px;
+    text-decoration-skip-ink: auto;
+  }
+
+  &:active {
+    background: #4B4B4B;
+    color: #FFFFFF !important;
+  }
+}
+
+.labelSection {
+  font-size: 14px;
+  font-weight: 600;
+  box-sizing: border-box;
+  box-shadow: none;
+  display: block;
+  padding: 5px 0px;
+  overflow-wrap: break-word;
+}
+
+.eventFilters {
+  align-items: flex-end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: -6px;
+}
+
+.dateFilter {
+  color: #555555;
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  gap: 5px;
+
+  input {
+    background: #FFFFFF;
+    border: 1px solid #C8C8C8;
+    border-radius: 4px;
+    color: #222222;
+    font: inherit;
+    min-height: 36px;
+    padding: 6px 10px;
+  }
+}
+
+.categoryFilter {
+  color: #555555;
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  gap: 5px;
+
+  select {
+    background: #FFFFFF;
+    border: 1px solid #C8C8C8;
+    border-radius: 4px;
+    color: #222222;
+    font: inherit;
+    min-height: 36px;
+    min-width: 180px;
+    padding: 6px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .customEvents3MGoModern {
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .tileBar {
+    gap: 8px;
+  }
+
+  .titleGroup {
+    gap: 9px;
+  }
+
+  .titleLine {
+    flex-basis: 40px;
+    width: 40px;
+  }
+
+  .tileTitle {
+    font-size: 22px;
+  }
+
+  .seeAll {
+    font-size: 13px !important;
+    padding: 7px 14px;
+  }
+
+  .eventCard {
+    gap: 14px;
+    min-height: 92px;
+    padding: 12px;
+  }
+
+  .eventDateContainer {
+    flex-basis: 64px;
+    height: 64px;
+    width: 64px;
+  }
+
+  .eventMonth {
+    font-size: 14px;
+  }
+
+  .eventDay {
+    font-size: 24px;
+  }
+
+  .eventTitle {
+    font-size: 18px;
+  }
+
+  .eventTime {
+    font-size: 14px;
+  }
+}
